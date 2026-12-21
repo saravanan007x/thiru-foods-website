@@ -47,14 +47,14 @@ export const CATEGORIES: CategoryMeta[] = [
     name: 'Dosa Mixes',
     eyebrow: 'Crisp & Traditional',
     description: 'Ready-to-cook millet and dal dosa mixes crafted for crisp, nourishing South Indian breakfasts.',
-    image: '/images/categories/dosa-mixes.webp',
+    image: `${import.meta.env.BASE_URL}images/categories/dosa-mixes.webp`,
   },
   {
     slug: 'breakfast-nutrition',
     name: 'Breakfast & Nutrition',
     eyebrow: 'Wholesome Mornings',
     description: 'Sprouted millet porridges, crunchy muesli, fluffy pancakes, health mixes, and beetroot-carrot malts.',
-    image: '/images/categories/breakfast-nutrition.webp',
+    image: `${import.meta.env.BASE_URL}images/categories/breakfast-nutrition.webp`,
     imageNote: 'Serving suggestion illustration',
   },
   {
@@ -62,7 +62,7 @@ export const CATEGORIES: CategoryMeta[] = [
     name: 'Noodles & Pasta',
     eyebrow: 'Modern Millet Classics',
     description: 'Barnyard and foxtail millet instant noodles, Hakka noodles, and pasta — maida-free and quick to cook.',
-    image: '/images/categories/noodles-pasta.webp',
+    image: `${import.meta.env.BASE_URL}images/categories/noodles-pasta.webp`,
     imageNote: 'Serving suggestion illustration',
   },
   {
@@ -70,14 +70,14 @@ export const CATEGORIES: CategoryMeta[] = [
     name: 'Traditional Mixes',
     eyebrow: 'Heritage Recipes',
     description: 'Little millet ghee cashew pongal, foxtail millet moong dal payasam, and Karuppu Kavuni chapati flour.',
-    image: '/images/products/original/little-millet-ghee-cashew-pongal-mix.webp',
+    image: `${import.meta.env.BASE_URL}images/products/original/little-millet-ghee-cashew-pongal-mix.webp`,
   },
   {
     slug: 'combo-packs',
     name: 'Combo Packs',
     eyebrow: 'Curated Value Bundles',
     description: 'Thoughtfully paired multi-pack collections for families, kids, immunity, and everyday millet cooking.',
-    image: '/images/combos/dosa-mixes-combo-composition.webp',
+    image: `${import.meta.env.BASE_URL}images/combos/dosa-mixes-combo-composition.webp`,
   },
 ];
 
@@ -118,18 +118,18 @@ export const PRODUCTS: Product[] = [
       "Mappillai Samba Beetroot Dosa Mix 300g",
       "Golden Bite Muesli 200 gram"
     ],
-    "image": "/images/products/original/immunity-boosters-combo.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/immunity-boosters-combo.webp`,
     "gallery": [
-      "/images/products/original/immunity-boosters-combo.webp",
-      "/images/products/gallery/immunity-boosters-combo-1.webp",
-      "/images/products/gallery/immunity-boosters-combo-2.webp",
-      "/images/products/gallery/immunity-boosters-combo-3.webp",
-      "/images/products/gallery/immunity-boosters-combo-4.webp",
-      "/images/products/gallery/immunity-boosters-combo-5.webp"
+      `${import.meta.env.BASE_URL}images/products/original/immunity-boosters-combo.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/immunity-boosters-combo-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/immunity-boosters-combo-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/immunity-boosters-combo-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/immunity-boosters-combo-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/immunity-boosters-combo-5.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
-    "comboCompositionImage": "/images/combos/immunity-boosters-combo-composition.webp",
+    "comboCompositionImage": `${import.meta.env.BASE_URL}images/combos/immunity-boosters-combo-composition.webp`,
     "officialUrl": "https://thirufoods.in/product/immunity-boosters-combo/"
   },
   {
@@ -163,15 +163,15 @@ export const PRODUCTS: Product[] = [
       "Finger Millet Rava Dosa Mix 200 gram",
       "Traditional Pearl Millet Moringa Leaves Dosa Mix 225 gram"
     ],
-    "image": "/images/products/original/diabetic-friendly-mixes-combo.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/diabetic-friendly-mixes-combo.webp`,
     "gallery": [
-      "/images/products/original/diabetic-friendly-mixes-combo.webp",
-      "/images/products/gallery/diabetic-friendly-mixes-combo-1.webp",
-      "/images/products/gallery/diabetic-friendly-mixes-combo-2.webp",
-      "/images/products/gallery/diabetic-friendly-mixes-combo-3.webp",
-      "/images/products/gallery/diabetic-friendly-mixes-combo-4.webp",
-      "/images/products/gallery/diabetic-friendly-mixes-combo-5.webp",
-      "/images/products/gallery/diabetic-friendly-mixes-combo-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/diabetic-friendly-mixes-combo.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/diabetic-friendly-mixes-combo-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/diabetic-friendly-mixes-combo-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/diabetic-friendly-mixes-combo-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/diabetic-friendly-mixes-combo-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/diabetic-friendly-mixes-combo-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/diabetic-friendly-mixes-combo-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -210,17 +210,17 @@ export const PRODUCTS: Product[] = [
       "Millet Pancake 200 gram",
       "Golden Bite Muesli 200 gram"
     ],
-    "image": "/images/products/original/kids-favourite-combo.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/kids-favourite-combo.webp`,
     "gallery": [
-      "/images/products/original/kids-favourite-combo.webp",
-      "/images/products/gallery/kids-favourite-combo-1.webp",
-      "/images/products/gallery/kids-favourite-combo-2.webp",
-      "/images/products/gallery/kids-favourite-combo-3.webp",
-      "/images/products/gallery/kids-favourite-combo-4.webp",
-      "/images/products/gallery/kids-favourite-combo-5.webp",
-      "/images/products/gallery/kids-favourite-combo-6.webp",
-      "/images/products/gallery/kids-favourite-combo-7.webp",
-      "/images/products/gallery/kids-favourite-combo-8.webp"
+      `${import.meta.env.BASE_URL}images/products/original/kids-favourite-combo.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-6.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-7.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/kids-favourite-combo-8.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -259,12 +259,12 @@ export const PRODUCTS: Product[] = [
       "Sprouted Finger Millet Porridge Mix 300 gram",
       "Beetroot and Carrot Millet Malt 300 gram"
     ],
-    "image": "/images/products/original/nutri-mixes-combo.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/nutri-mixes-combo.webp`,
     "gallery": [
-      "/images/products/original/nutri-mixes-combo.webp",
-      "/images/products/gallery/nutri-mixes-combo-1.webp",
-      "/images/products/gallery/nutri-mixes-combo-2.webp",
-      "/images/products/gallery/nutri-mixes-combo-3.webp"
+      `${import.meta.env.BASE_URL}images/products/original/nutri-mixes-combo.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/nutri-mixes-combo-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/nutri-mixes-combo-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/nutri-mixes-combo-3.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -300,18 +300,18 @@ export const PRODUCTS: Product[] = [
       "Barnyard Millet Besarat Dosa Mix 300g",
       "Traditional Pearl Millet Moringa Leaves Dosa Mix 300 gram"
     ],
-    "image": "/images/products/original/dosa-mixes-combo.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/dosa-mixes-combo.webp`,
     "gallery": [
-      "/images/products/original/dosa-mixes-combo.webp",
-      "/images/products/gallery/dosa-mixes-combo-1.webp",
-      "/images/products/gallery/dosa-mixes-combo-2.webp",
-      "/images/products/gallery/dosa-mixes-combo-3.webp",
-      "/images/products/gallery/dosa-mixes-combo-4.webp",
-      "/images/products/gallery/dosa-mixes-combo-5.webp"
+      `${import.meta.env.BASE_URL}images/products/original/dosa-mixes-combo.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/dosa-mixes-combo-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/dosa-mixes-combo-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/dosa-mixes-combo-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/dosa-mixes-combo-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/dosa-mixes-combo-5.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
-    "comboCompositionImage": "/images/combos/dosa-mixes-combo-composition.webp",
+    "comboCompositionImage": `${import.meta.env.BASE_URL}images/combos/dosa-mixes-combo-composition.webp`,
     "officialUrl": "https://thirufoods.in/product/dosa-mixes-combo/"
   },
   {
@@ -344,17 +344,17 @@ export const PRODUCTS: Product[] = [
       "Foxtail Millet Hakka Noodles 230 gram",
       "Barnyard Millet Pasta 200 gram"
     ],
-    "image": "/images/products/original/healthy-family-combo.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/healthy-family-combo.webp`,
     "gallery": [
-      "/images/products/original/healthy-family-combo.webp",
-      "/images/products/gallery/healthy-family-combo-1.webp",
-      "/images/products/gallery/healthy-family-combo-2.webp",
-      "/images/products/gallery/healthy-family-combo-3.webp",
-      "/images/products/gallery/healthy-family-combo-4.webp"
+      `${import.meta.env.BASE_URL}images/products/original/healthy-family-combo.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/healthy-family-combo-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/healthy-family-combo-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/healthy-family-combo-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/healthy-family-combo-4.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
-    "comboCompositionImage": "/images/combos/healthy-family-combo-composition.webp",
+    "comboCompositionImage": `${import.meta.env.BASE_URL}images/combos/healthy-family-combo-composition.webp`,
     "officialUrl": "https://thirufoods.in/product/healthy-family-combo/"
   },
   {
@@ -383,15 +383,15 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/golden-bite-muesli-200-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/golden-bite-muesli-200-gram.webp`,
     "gallery": [
-      "/images/products/original/golden-bite-muesli-200-gram.webp",
-      "/images/products/gallery/golden-bite-muesli-200-gram-1.webp",
-      "/images/products/gallery/golden-bite-muesli-200-gram-2.webp",
-      "/images/products/gallery/golden-bite-muesli-200-gram-3.webp",
-      "/images/products/gallery/golden-bite-muesli-200-gram-4.webp",
-      "/images/products/gallery/golden-bite-muesli-200-gram-5.webp",
-      "/images/products/gallery/golden-bite-muesli-200-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/golden-bite-muesli-200-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/golden-bite-muesli-200-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/golden-bite-muesli-200-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/golden-bite-muesli-200-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/golden-bite-muesli-200-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/golden-bite-muesli-200-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/golden-bite-muesli-200-gram-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -423,15 +423,15 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/millet-pancake-200-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/millet-pancake-200-gram.webp`,
     "gallery": [
-      "/images/products/original/millet-pancake-200-gram.webp",
-      "/images/products/gallery/millet-pancake-200-gram-1.webp",
-      "/images/products/gallery/millet-pancake-200-gram-2.webp",
-      "/images/products/gallery/millet-pancake-200-gram-3.webp",
-      "/images/products/gallery/millet-pancake-200-gram-4.webp",
-      "/images/products/gallery/millet-pancake-200-gram-5.webp",
-      "/images/products/gallery/millet-pancake-200-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/millet-pancake-200-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/millet-pancake-200-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/millet-pancake-200-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/millet-pancake-200-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/millet-pancake-200-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/millet-pancake-200-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/millet-pancake-200-gram-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -463,15 +463,15 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/barnyard-millet-pasta-200-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-pasta-200-gram.webp`,
     "gallery": [
-      "/images/products/original/barnyard-millet-pasta-200-gram.webp",
-      "/images/products/gallery/barnyard-millet-pasta-200-gram-1.webp",
-      "/images/products/gallery/barnyard-millet-pasta-200-gram-2.webp",
-      "/images/products/gallery/barnyard-millet-pasta-200-gram-3.webp",
-      "/images/products/gallery/barnyard-millet-pasta-200-gram-4.webp",
-      "/images/products/gallery/barnyard-millet-pasta-200-gram-5.webp",
-      "/images/products/gallery/barnyard-millet-pasta-200-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-pasta-200-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-pasta-200-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-pasta-200-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-pasta-200-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-pasta-200-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-pasta-200-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-pasta-200-gram-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -503,9 +503,9 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/barnyard-millet-instant-noodles-230-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-instant-noodles-230-gram.webp`,
     "gallery": [
-      "/images/products/original/barnyard-millet-instant-noodles-230-gram.webp"
+      `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-instant-noodles-230-gram.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -537,9 +537,9 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/foxtail-millet-instant-noodles-230-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/foxtail-millet-instant-noodles-230-gram.webp`,
     "gallery": [
-      "/images/products/original/foxtail-millet-instant-noodles-230-gram.webp"
+      `${import.meta.env.BASE_URL}images/products/original/foxtail-millet-instant-noodles-230-gram.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -573,9 +573,9 @@ export const PRODUCTS: Product[] = [
       "With no maida, no preservatives, and no artificial colors, this pack is a smart and nutritious choice for kids, adults, and elders who love noodles but want a healthier option."
     ],
     "comboItems": [],
-    "image": "/images/products/original/barnyard-millet-hakka-noodles-230-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-hakka-noodles-230-gram.webp`,
     "gallery": [
-      "/images/products/original/barnyard-millet-hakka-noodles-230-gram.webp"
+      `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-hakka-noodles-230-gram.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -607,9 +607,9 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/foxtail-millet-hakka-noodles-230-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/foxtail-millet-hakka-noodles-230-gram.webp`,
     "gallery": [
-      "/images/products/original/foxtail-millet-hakka-noodles-230-gram.webp"
+      `${import.meta.env.BASE_URL}images/products/original/foxtail-millet-hakka-noodles-230-gram.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -641,14 +641,14 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/bcm-beetroot-carrot-millet-malt-250-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/bcm-beetroot-carrot-millet-malt-250-gram.webp`,
     "gallery": [
-      "/images/products/original/bcm-beetroot-carrot-millet-malt-250-gram.webp",
-      "/images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-1.webp",
-      "/images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-2.webp",
-      "/images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-3.webp",
-      "/images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-4.webp",
-      "/images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-5.webp"
+      `${import.meta.env.BASE_URL}images/products/original/bcm-beetroot-carrot-millet-malt-250-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/bcm-beetroot-carrot-millet-malt-250-gram-5.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -680,15 +680,15 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram.webp`,
     "gallery": [
-      "/images/products/original/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram.webp",
-      "/images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-1.webp",
-      "/images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-2.webp",
-      "/images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-3.webp",
-      "/images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-4.webp",
-      "/images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-5.webp",
-      "/images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/traditional-pearl-millet-moringa-leaves-dosa-mix-300-gram-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -720,15 +720,15 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/barnyard-millet-besarat-dosa-mix-300g.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-besarat-dosa-mix-300g.webp`,
     "gallery": [
-      "/images/products/original/barnyard-millet-besarat-dosa-mix-300g.webp",
-      "/images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-1.webp",
-      "/images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-2.webp",
-      "/images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-3.webp",
-      "/images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-4.webp",
-      "/images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-5.webp",
-      "/images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/barnyard-millet-besarat-dosa-mix-300g.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/barnyard-millet-besarat-dosa-mix-300g-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -759,15 +759,15 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram.webp`,
     "gallery": [
-      "/images/products/original/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram.webp",
-      "/images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-1.webp",
-      "/images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-2.webp",
-      "/images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-3.webp",
-      "/images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-4.webp",
-      "/images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-5.webp",
-      "/images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/karuppu-kavuni-rice-multi-millet-chapati-mix-300-gram-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -799,18 +799,18 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/sprouted-finger-millet-porridge-mix-300-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/sprouted-finger-millet-porridge-mix-300-gram.webp`,
     "gallery": [
-      "/images/products/original/sprouted-finger-millet-porridge-mix-300-gram.webp",
-      "/images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-1.webp",
-      "/images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-2.webp",
-      "/images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-3.webp",
-      "/images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-4.webp",
-      "/images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-5.webp",
-      "/images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/sprouted-finger-millet-porridge-mix-300-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/sprouted-finger-millet-porridge-mix-300-gram-6.webp`
     ],
-    "transparentImage": "/images/products/transparent/sprouted-finger-millet-porridge-mix.webp",
-    "backTransparentImage": "/images/products/transparent/sprouted-finger-millet-porridge-mix-back.webp",
+    "transparentImage": `${import.meta.env.BASE_URL}images/products/transparent/sprouted-finger-millet-porridge-mix.webp`,
+    "backTransparentImage": `${import.meta.env.BASE_URL}images/products/transparent/sprouted-finger-millet-porridge-mix-back.webp`,
     "comboCompositionImage": null,
     "officialUrl": "https://thirufoods.in/product/sprouted-finger-millet-porridge-mix-300-gram/"
   },
@@ -838,17 +838,17 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/finger-millet-rava-dosa-mix-300-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/finger-millet-rava-dosa-mix-300-gram.webp`,
     "gallery": [
-      "/images/products/original/finger-millet-rava-dosa-mix-300-gram.webp",
-      "/images/products/gallery/finger-millet-rava-dosa-mix-300-gram-1.webp",
-      "/images/products/gallery/finger-millet-rava-dosa-mix-300-gram-2.webp",
-      "/images/products/gallery/finger-millet-rava-dosa-mix-300-gram-3.webp",
-      "/images/products/gallery/finger-millet-rava-dosa-mix-300-gram-4.webp",
-      "/images/products/gallery/finger-millet-rava-dosa-mix-300-gram-5.webp",
-      "/images/products/gallery/finger-millet-rava-dosa-mix-300-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/finger-millet-rava-dosa-mix-300-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/finger-millet-rava-dosa-mix-300-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/finger-millet-rava-dosa-mix-300-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/finger-millet-rava-dosa-mix-300-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/finger-millet-rava-dosa-mix-300-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/finger-millet-rava-dosa-mix-300-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/finger-millet-rava-dosa-mix-300-gram-6.webp`
     ],
-    "transparentImage": "/images/products/transparent/finger-millet-rava-dosa-mix.webp",
+    "transparentImage": `${import.meta.env.BASE_URL}images/products/transparent/finger-millet-rava-dosa-mix.webp`,
     "backTransparentImage": null,
     "comboCompositionImage": null,
     "officialUrl": "https://thirufoods.in/product/finger-millet-rava-dosa-mix-300-gram/"
@@ -877,17 +877,17 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/multi-millet-dal-crispy-dosa-mix-300-gram.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/multi-millet-dal-crispy-dosa-mix-300-gram.webp`,
     "gallery": [
-      "/images/products/original/multi-millet-dal-crispy-dosa-mix-300-gram.webp",
-      "/images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-1.webp",
-      "/images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-2.webp",
-      "/images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-3.webp",
-      "/images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-4.webp",
-      "/images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-5.webp",
-      "/images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/multi-millet-dal-crispy-dosa-mix-300-gram.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-dal-crispy-dosa-mix-300-gram-6.webp`
     ],
-    "transparentImage": "/images/products/transparent/multi-millet-dal-crispy-dosa-mix.webp",
+    "transparentImage": `${import.meta.env.BASE_URL}images/products/transparent/multi-millet-dal-crispy-dosa-mix.webp`,
     "backTransparentImage": null,
     "comboCompositionImage": null,
     "officialUrl": "https://thirufoods.in/product/multi-millet-dal-crispy-dosa-mix-300-gram/"
@@ -919,14 +919,14 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/multi-millet-health-mix-300g.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/multi-millet-health-mix-300g.webp`,
     "gallery": [
-      "/images/products/original/multi-millet-health-mix-300g.webp",
-      "/images/products/gallery/multi-millet-health-mix-300g-1.webp",
-      "/images/products/gallery/multi-millet-health-mix-300g-2.webp",
-      "/images/products/gallery/multi-millet-health-mix-300g-3.webp",
-      "/images/products/gallery/multi-millet-health-mix-300g-4.webp",
-      "/images/products/gallery/multi-millet-health-mix-300g-5.webp"
+      `${import.meta.env.BASE_URL}images/products/original/multi-millet-health-mix-300g.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-health-mix-300g-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-health-mix-300g-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-health-mix-300g-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-health-mix-300g-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/multi-millet-health-mix-300g-5.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -958,15 +958,15 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/mappillai-samba-beetroot-dosa-mix-300g.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/mappillai-samba-beetroot-dosa-mix-300g.webp`,
     "gallery": [
-      "/images/products/original/mappillai-samba-beetroot-dosa-mix-300g.webp",
-      "/images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-1.webp",
-      "/images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-2.webp",
-      "/images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-3.webp",
-      "/images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-4.webp",
-      "/images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-5.webp",
-      "/images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-6.webp"
+      `${import.meta.env.BASE_URL}images/products/original/mappillai-samba-beetroot-dosa-mix-300g.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-5.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/mappillai-samba-beetroot-dosa-mix-300g-6.webp`
     ],
     "transparentImage": null,
     "backTransparentImage": null,
@@ -995,16 +995,16 @@ export const PRODUCTS: Product[] = [
     "ingredients": [],
     "preparation": [],
     "comboItems": [],
-    "image": "/images/products/original/little-millet-ghee-cashew-pongal-mix.webp",
+    "image": `${import.meta.env.BASE_URL}images/products/original/little-millet-ghee-cashew-pongal-mix.webp`,
     "gallery": [
-      "/images/products/original/little-millet-ghee-cashew-pongal-mix.webp",
-      "/images/products/gallery/little-millet-ghee-cashew-pongal-mix-1.webp",
-      "/images/products/gallery/little-millet-ghee-cashew-pongal-mix-2.webp",
-      "/images/products/gallery/little-millet-ghee-cashew-pongal-mix-3.webp",
-      "/images/products/gallery/little-millet-ghee-cashew-pongal-mix-4.webp",
-      "/images/products/gallery/little-millet-ghee-cashew-pongal-mix-5.webp"
+      `${import.meta.env.BASE_URL}images/products/original/little-millet-ghee-cashew-pongal-mix.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/little-millet-ghee-cashew-pongal-mix-1.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/little-millet-ghee-cashew-pongal-mix-2.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/little-millet-ghee-cashew-pongal-mix-3.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/little-millet-ghee-cashew-pongal-mix-4.webp`,
+      `${import.meta.env.BASE_URL}images/products/gallery/little-millet-ghee-cashew-pongal-mix-5.webp`
     ],
-    "transparentImage": "/images/products/transparent/little-millet-ghee-cashew-pongal-mix.webp",
+    "transparentImage": `${import.meta.env.BASE_URL}images/products/transparent/little-millet-ghee-cashew-pongal-mix.webp`,
     "backTransparentImage": null,
     "comboCompositionImage": null,
     "officialUrl": "https://thirufoods.in/product/little-millet-ghee-cashew-pongal-mix/"

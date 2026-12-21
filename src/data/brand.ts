@@ -3,7 +3,7 @@ export const BRAND = {
   legalEntity: 'Meythamil Naturals Private Limited',
   tagline: 'Goodness in Every Grain.',
   subTagline: 'Traditional millet foods, thoughtfully crafted for modern kitchens.',
-  logo: '/images/brand/thiru-foods-logo.webp',
+  logo: `${import.meta.env.BASE_URL}images/brand/thiru-foods-logo.webp`,
   website: 'https://thirufoods.in/',
   email: 'thirufoodsofficial@gmail.com',
   phone: '+91 9842045026',

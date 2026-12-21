@@ -26,7 +26,7 @@ export function AboutPage() {
           <div className="lg:col-span-6 space-y-2">
             <div className="aspect-[16/10] rounded-[2rem] overflow-hidden bg-[#F0FDF4]">
               <img
-                src="/images/lifestyle/millet-farming-landscape.webp"
+                src={`${import.meta.env.BASE_URL}images/lifestyle/millet-farming-landscape.webp`}
                 alt="Illustrative millet farming landscape"
                 className="w-full h-full object-cover"
               />

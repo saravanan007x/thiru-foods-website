@@ -24,7 +24,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     headline: 'Multi Millet Dal Crispy Dosa Mix',
     tagline:
       'A wholesome blend of traditional millets and protein-rich dals crafted for golden, crisp dosas in minutes.',
-    transparentImage: '/images/products/transparent/multi-millet-dal-crispy-dosa-mix.webp',
+    transparentImage: `${import.meta.env.BASE_URL}images/products/transparent/multi-millet-dal-crispy-dosa-mix.webp`,
   },
   {
     slug: 'finger-millet-rava-dosa-mix-300-gram',
@@ -32,7 +32,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     headline: 'Finger Millet Rava Dosa Mix',
     tagline:
       'Lacy, crisp rava dosas powered by ragi (finger millet) for a light, nourishing South Indian breakfast.',
-    transparentImage: '/images/products/transparent/finger-millet-rava-dosa-mix.webp',
+    transparentImage: `${import.meta.env.BASE_URL}images/products/transparent/finger-millet-rava-dosa-mix.webp`,
   },
   {
     slug: 'little-millet-ghee-cashew-pongal-mix',
@@ -40,7 +40,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     headline: 'Little Millet Ghee Cashew Pongal Mix',
     tagline:
       'Aromatic, hearty pongal made with little millet (samai), roasted cashews, and traditional spices.',
-    transparentImage: '/images/products/transparent/little-millet-ghee-cashew-pongal-mix.webp',
+    transparentImage: `${import.meta.env.BASE_URL}images/products/transparent/little-millet-ghee-cashew-pongal-mix.webp`,
   },
   {
     slug: 'sprouted-finger-millet-porridge-mix-300-gram',
@@ -48,8 +48,8 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     headline: 'Sprouted Finger Millet Porridge Mix',
     tagline:
       'Finely milled sprouted ragi porridge mix designed for smooth, comforting bowls across every generation.',
-    transparentImage: '/images/products/transparent/sprouted-finger-millet-porridge-mix.webp',
-    backImage: '/images/products/transparent/sprouted-finger-millet-porridge-mix-back.webp',
+    transparentImage: `${import.meta.env.BASE_URL}images/products/transparent/sprouted-finger-millet-porridge-mix.webp`,
+    backImage: `${import.meta.env.BASE_URL}images/products/transparent/sprouted-finger-millet-porridge-mix-back.webp`,
   },
 ];
 
@@ -176,7 +176,7 @@ export function PedestalShowcase() {
               >
                 {/* Supplied Green Circular Pedestal Backdrop */}
                 <img
-                  src="/images/backgrounds/green-pedestal.webp"
+                  src={`${import.meta.env.BASE_URL}images/backgrounds/green-pedestal.webp`}
                   alt=""
                   aria-hidden="true"
                   className="absolute inset-0 w-full h-full object-cover object-bottom select-none"
@@ -184,7 +184,7 @@ export function PedestalShowcase() {
 
                 {/* Subtle botanical accent */}
                 <img
-                  src="/images/ingredients/floating-millet-leaves.webp"
+                  src={`${import.meta.env.BASE_URL}images/ingredients/floating-millet-leaves.webp`}
                   alt=""
                   aria-hidden="true"
                   className="pointer-events-none absolute -top-6 -right-8 w-56 h-56 object-contain opacity-30"

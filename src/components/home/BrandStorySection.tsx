@@ -64,7 +64,7 @@ export function BrandStorySection() {
             <div className="relative aspect-[16/11] rounded-[2rem] overflow-hidden bg-[#F0FDF4]">
               <img
                 ref={imgRef}
-                src="/images/lifestyle/millet-farming-landscape.webp"
+                src={`${import.meta.env.BASE_URL}images/lifestyle/millet-farming-landscape.webp`}
                 alt="Illustrative millet farming landscape at golden hour"
                 loading="lazy"
                 className="w-full h-full object-cover will-change-transform"

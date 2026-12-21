@@ -280,7 +280,7 @@ export function HeroSection() {
             {/* Floating Millet Grains & Botanical Leaves Layer */}
             <div className="hero-parallax-leaves pointer-events-none absolute inset-0 flex items-center justify-center z-0">
               <img
-                src="/images/ingredients/floating-millet-leaves.webp"
+                src={`${import.meta.env.BASE_URL}images/ingredients/floating-millet-leaves.webp`}
                 alt=""
                 aria-hidden="true"
                 className="hero-botanical w-[94%] max-w-[660px] h-auto object-contain opacity-90 select-none"
@@ -296,7 +296,7 @@ export function HeroSection() {
                   className="block group"
                 >
                   <img
-                    src="/images/products/transparent/sprouted-finger-millet-porridge-mix.webp"
+                    src={`${import.meta.env.BASE_URL}images/products/transparent/sprouted-finger-millet-porridge-mix.webp`}
                     alt="Sprouted Finger Millet Porridge Mix"
                     className="hero-float-back w-full h-auto object-contain opacity-95 drop-shadow-[0_18px_28px_rgba(5,46,22,0.16)] transition-transform duration-300 group-hover:scale-105"
                   />
@@ -313,7 +313,7 @@ export function HeroSection() {
                   className="block group"
                 >
                   <img
-                    src="/images/products/transparent/little-millet-ghee-cashew-pongal-mix.webp"
+                    src={`${import.meta.env.BASE_URL}images/products/transparent/little-millet-ghee-cashew-pongal-mix.webp`}
                     alt="Little Millet Ghee Cashew Pongal Mix"
                     className="hero-float-left w-full h-auto object-contain drop-shadow-[0_24px_34px_rgba(5,46,22,0.2)] transition-transform duration-300 group-hover:scale-105"
                   />
@@ -331,7 +331,7 @@ export function HeroSection() {
                   className="block group"
                 >
                   <img
-                    src="/images/products/transparent/finger-millet-rava-dosa-mix.webp"
+                    src={`${import.meta.env.BASE_URL}images/products/transparent/finger-millet-rava-dosa-mix.webp`}
                     alt="Finger Millet Rava Dosa Mix"
                     className="hero-float-right w-full h-auto object-contain drop-shadow-[0_24px_34px_rgba(5,46,22,0.2)] transition-transform duration-300 group-hover:scale-105"
                   />
@@ -349,7 +349,7 @@ export function HeroSection() {
                   className="block group"
                 >
                   <img
-                    src="/images/products/transparent/multi-millet-dal-crispy-dosa-mix.webp"
+                    src={`${import.meta.env.BASE_URL}images/products/transparent/multi-millet-dal-crispy-dosa-mix.webp`}
                     alt="Multi Millet Dal Crispy Dosa Mix"
                     className="hero-float-center w-full h-auto object-contain drop-shadow-[0_32px_44px_rgba(5,46,22,0.26)] transition-transform duration-300 group-hover:scale-[1.03]"
                   />
